@@ -29,7 +29,11 @@ RoPeek updates itself: go to **Settings → Updates**. Nothing installs until yo
 - The **Activity** log shows what happened, including any click that could not go through.
 
 ### More tools
+Tools for each game, in their own category. Turn a game's category off when you play something else: its tools are hidden and its hotkeys do nothing.
+
+**Anime Pixel Legend**
 - **Summon:** keeps clicking your summon spot on the accounts you pick.
+- **Summon detection:** while Summon runs, looks in each account for the Divine rainbow and the Secret and Mythic colors you pick. A find beeps, shows in the Activity log, goes to Discord when a webhook is set, and can stop Summon.
 - **Auto click auction:** clicks the auction spot for you.
 
 ### Settings
